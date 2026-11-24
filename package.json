@@ -1,0 +1,20 @@
+{
+  "name": "heroi-aventura",
+  "version": "1.0.0",
+  "description": "Desafio DIO: Escrevendo Classes de Um Jogo - Implementação da classe Heroi com ataque polimórfico",
+  "main": "heroi.js",
+  "scripts": {
+    "start": "node heroi.js",
+    "test": "node heroi.js"
+  },
+  "keywords": [
+    "dio",
+    "javascript",
+    "classes",
+    "es6",
+    "heroi",
+    "jogo"
+  ],
+  "author": "",
+  "license": "MIT"
+}
